@@ -1,0 +1,6 @@
+{
+  "name": "Agile Lernkärtchen",
+  "description": "Eine interaktive Flashcard-App zum Lernen von agilen Methoden und Begriffen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
